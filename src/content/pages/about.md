@@ -21,3 +21,4 @@ Python, TypeScript, React, Next.js, Postgres, Tailwind.
 - I play badminton twice (or more) a week
 - Currently learning how to ski, which mostly means learning how to fall
 - Vice President of PERMIKA Calgary, the Indonesian student association, where I help put together events that bring people together
+- I have too many interests and no plans to cut back. I love exploring new things.
