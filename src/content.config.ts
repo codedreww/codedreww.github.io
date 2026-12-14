@@ -4,7 +4,7 @@ import { z } from "astro/zod";
 
 // scenes in dither.ts
 const scene = z
-  .enum(["hills", "sea", "rings", "windows", "bars"])
+  .enum(["hills", "rain", "papers", "terminal", "checklist", "path", "monas", "chart", "pumpjack", "rockies"])
   .default("hills");
 
 // Blocks of text on the home page (pages)
@@ -35,6 +35,7 @@ const experience = defineCollection({
     role: z.string(),
     place: z.string(),
     years: z.string(),
+    incoming: z.boolean().default(false), // shows a small "incoming" tag beside the company
     scene,
     order: z.number().default(99),
   }),

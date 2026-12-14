@@ -9,8 +9,7 @@ Most of what I make starts as something I needed myself. If I end up using it ev
 ## Now
 
 - Open sourcing Daybook, my personal dashboard
-- Working through the NeetCode 150 and trying to land a SWE internship
-- Learning more about AI and building agents
+- Learning how to be an AI engineer, working through Stanford's CS146S: The Modern Software Developer
 - Doing my best every day!
 
 ## What I work with

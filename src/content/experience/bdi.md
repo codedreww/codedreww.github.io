@@ -2,7 +2,7 @@
 role: AI & Automation Intern
 place: Bank Danamon Indonesia
 years: "2026"
-scene: hills
+scene: monas
 order: 1
 ---
 

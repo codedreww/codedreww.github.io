@@ -1,6 +1,7 @@
 ---
 role: Enterprise Solution Consultant
-place: KMPG Canada
+place: KPMG Canada
 years: "2027"
+incoming: true
 order: 2
 ---

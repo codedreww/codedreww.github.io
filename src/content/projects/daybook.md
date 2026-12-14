@@ -13,13 +13,13 @@ tags:
     Better Auth,
     CodeMirror 6,
   ]
-scene: hills
+scene: checklist
 order: 1
 ---
 
-## Link:
+## Link
 
-https://internship-tracker-mu-lyart.vercel.app/
+[internship-tracker-mu-lyart.vercel.app](https://internship-tracker-mu-lyart.vercel.app/)
 
 ## Why I built it
 

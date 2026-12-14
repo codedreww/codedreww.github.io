@@ -13,7 +13,13 @@ const { Content } = await render(entry);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<Split title={entry.data.role} heading={entry.data.role} caption={entry.data.place} scene={entry.data.scene}>
+<Split
+  title={entry.data.role}
+  heading={entry.data.role}
+  caption={entry.data.place}
+  scene={entry.data.scene}
+  description={`${entry.data.role} at ${entry.data.place} (${entry.data.years}).`}
+>
   <a class="back" href={`${base}/#experience`} data-back>Back to experience <kbd>esc</kbd></a>
   <p class="tags"><span>{entry.data.years}</span></p>
   <article class="md"><Content /></article>

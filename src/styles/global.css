@@ -137,7 +137,20 @@ kbd {
   text-decoration: none;
 }
 .roles .row {
-  grid-template-columns: 1fr 1fr auto;
+  /* The date column has a fixed width, so the columns line up from row to row. */
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 72px;
+}
+.roles .row .y {
+  text-align: right;
+}
+.soon {
+  margin-left: 6px;
+  padding: 1px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: 11px var(--mono);
+  color: var(--accent);
+  white-space: nowrap;
 }
 .row .t {
   font-weight: 500;
@@ -213,6 +226,15 @@ a.row:hover .t {
 }
 .md h2::before {
   content: "## ";
+  color: var(--mid);
+}
+.md h3 {
+  margin: 22px 0 6px;
+  font: 500 13px var(--mono);
+  color: var(--fg);
+}
+.md h3::before {
+  content: "### ";
   color: var(--mid);
 }
 .md p,
@@ -302,9 +324,11 @@ a.row:hover .t {
   .flow {
     padding: 32px 16px 96px;
   }
-  .row,
-  .roles .row {
+  .row {
     grid-template-columns: 1fr auto;
+  }
+  .roles .row {
+    grid-template-columns: minmax(0, 1fr) 72px;
   }
   .row .b {
     grid-column: 1 / -1;

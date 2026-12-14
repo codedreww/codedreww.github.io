@@ -3,12 +3,24 @@ import { ClientRouter } from 'astro:transitions';
 import '../styles/global.css';
 
 interface Props {
-  title: string;   // shown in the browser tab
-  heading: string; // the large text on the plate over the scene
-  caption: string; // the small text under it
-  scene: string;   // which scene from dither.ts to draw
+  title: string;        // shown in the browser tab
+  heading: string;      // the large text on the plate over the scene
+  caption: string;      // the small text under it
+  scene: string;        // which scene from dither.ts to draw
+  description?: string; // shown in search results and link previews
+  noindex?: boolean;    // prevents search engines from indexing pages like 404
 }
-const { title, heading, caption, scene } = Astro.props;
+const {
+  title,
+  heading,
+  caption,
+  scene,
+  description = 'Andrew Tan, software developer. Projects and experience.',
+  noindex = false,
+} = Astro.props;
+
+const pageTitle = title === 'Andrew Tan' ? title : `${title} | Andrew Tan`;
+const canonicalURL = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
 
 // Works whether the site lives at the root of a domain or in a sub-folder.
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -19,8 +31,18 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title === 'Andrew Tan' ? title : `${title} | Andrew Tan`}</title>
-    <meta name="description" content="Andrew Tan, software developer. Projects and experience." />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {canonicalURL && <link rel="canonical" href={canonicalURL} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Andrew Tan" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    {canonicalURL && <meta property="og:url" content={canonicalURL} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -66,7 +88,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       </main>
     </div>
 
-    <button class="theme" type="button" data-theme-button aria-label="Change theme"></button>
+    <button class="theme" type="button" data-theme-button aria-label="Change theme (current: vesper)">vesper</button>
 
     <script>
       import { startScene } from '../scripts/dither';
@@ -76,7 +98,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       // Shows the current theme's name on the button.
       function labelThemeButton() {
         const button = document.querySelector('[data-theme-button]');
-        if (button) button.textContent = document.documentElement.dataset.theme ?? '';
+        const current = document.documentElement.dataset.theme ?? themes[0];
+        if (button) {
+          button.textContent = current;
+          button.setAttribute('aria-label', `Change theme (current: ${current})`);
+        }
       }
 
       // Each click moves to the next theme in the list.

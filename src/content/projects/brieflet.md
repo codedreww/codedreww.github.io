@@ -3,7 +3,7 @@ title: Brieflet
 blurb: Daily briefing around newest AI papers & news that interests me.
 year: 2026
 tags: [Python, Streamlit, SQLite, Discord, pytest]
-scene: hills
+scene: papers
 order: 3
 ---
 

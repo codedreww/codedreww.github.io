@@ -1,0 +1,23 @@
+---
+import Split from '../layouts/Split.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<Split
+  title="Not found"
+  heading="404"
+  caption="page not found"
+  scene="hills"
+  description="Page not found."
+  noindex={true}
+>
+  <a class="back" href={`${base}/`} data-back>Back home <kbd>esc</kbd></a>
+  <p class="lede">That page isn't here.</p>
+  <article class="md">
+    <p>
+      The link might be old or mistyped. Head back to the <a href={`${base}/`}>home page</a> or
+      browse <a href={`${base}/#projects`}>projects</a>.
+    </p>
+  </article>
+</Split>

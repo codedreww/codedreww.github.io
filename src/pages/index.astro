@@ -15,7 +15,7 @@ const projects = (await getCollection('projects')).sort((a, b) => a.data.order -
 const experience = (await getCollection('experience')).sort((a, b) => a.data.order - b.data.order);
 ---
 
-<Split title="Andrew Tan" heading="Andrew Tan" caption="software developer" scene="hills">
+<Split title="Andrew Tan" heading="Andrew Tan" caption="software developer" scene="rain">
   <article class="md intro"><About /></article>
 
   <h2 id="projects">Projects</h2>
@@ -41,7 +41,10 @@ const experience = (await getCollection('experience')).sort((a, b) => a.data.ord
         <li>
           <Row class="row" href={hasPage ? `${base}/experience/${job.id}/` : undefined}>
             <span class="t">{job.data.role}</span>
-            <span class="b">{job.data.place}</span>
+            <span class="b">
+              {job.data.place}
+              {job.data.incoming && <em class="soon">incoming</em>}
+            </span>
             <span class="y">{job.data.years}</span>
           </Row>
         </li>
