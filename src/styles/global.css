@@ -228,10 +228,11 @@ a.row:hover .t {
   content: "## ";
   color: var(--mid);
 }
+/* A subheading: the same colour as h2, one size smaller and lighter. */
 .md h3 {
   margin: 22px 0 6px;
-  font: 500 13px var(--mono);
-  color: var(--fg);
+  font: 400 12px var(--mono);
+  color: var(--accent);
 }
 .md h3::before {
   content: "### ";

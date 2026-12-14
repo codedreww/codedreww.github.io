@@ -43,13 +43,13 @@ Since this was a database course, most of the design work went into the schema. 
 - The planner, where you move courses into your fall and winter semesters.
 - The course catalog's filtering.
 - The sign-in page.
-- Interest tags.
-
-It is a prototype. It works, but it is not being updated or maintained.
+- The interest tags.
 
 ## Results
 
 We were pretty satisfied with it. It does what we set out to build, and there is clear room to make it better.
+
+It is a prototype. It works, but it is not being updated or maintained.
 
 ## What I would change
 

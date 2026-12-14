@@ -42,6 +42,7 @@ Daybook is a full-stack Next.js app on Postgres, deployed on Vercel.
 
 - **Internships.** A Claude automation runs every day, searches for internships that fit me, and adds them to Daybook through the MCP server. I open the app to a list of new roles to review instead of searching for them myself.
 - **Todos.** Every morning I add my todos for the day, then check them off as I go.
+- **Notes.** I write down anything that comes to mind, or any plan I have, and it gets saved into a separate private GitHub repo called Notes.
 
 ## Future progress
 

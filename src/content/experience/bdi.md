@@ -6,12 +6,12 @@ scene: monas
 order: 1
 ---
 
-Four months (May to September 2026) in Jakarta on the bank's AI and automation team, building AI pilots and automations in a regulated environment where requirements are rarely clear.
+I did this internship for four months, May to September 2026, in Jakarta on the bank's AI and automation team. My job was building AI pilots and automations in a regulated environment where requirements are rarely clear.
 
 ## What I did
 
-- **Credit analysis pilot.** I was the sole backend developer on a pilot that helps credit teams analyze credit documents. I built the backend in TypeScript, Node.js, and Express, covering document processing with OCR, structured LLM prompts routed to different models depending on the task, JSON output, Excel import and export, REST APIs, authentication, and job logging. It was built to plug into an existing internal platform, and another developer is continuing it after my internship.
-- **Working with the business.** I met business users every week to demo progress and clarify requirements. I also represented the IT team in user story meetings, flagging roadblocks and requests that weren't technically feasible. My mentor approved my first design, but a solution architect suggested a better approach a week later, so I rebuilt around it.
+- **Credit analysis pilot.** I was the sole backend developer on a pilot that helps credit teams analyze credit documents. I built it in TypeScript, Node.js and Express, covering document processing with OCR, structured LLM prompts routed to different models, JSON outputs, Excel import and export, REST APIs, authentication and job logging. It was built to plug into an existing internal platform. This is where I learned the most about how embeddings and vector databases work, how Qdrant works, and how a RAG system connects to it.
+- **Working with the business.** I met business users every week to demo progress and clarify requirements. The most important part was helping say what was feasible and what was not.
 - **Improving an internal chatbot.** I investigated why an internal RAG chatbot struggled to find documents in its knowledge base. I traced the issues through retrieval and the vector database, tuned prompts, and documented my recommendations.
 - **Frontier model proof of concept.** I built a proof of concept connecting a cloud AI platform to an on-premise knowledge base through a REST API, to test whether stronger models could work with internal data.
 - **News summarization automation.** I built an automation with Power Automate and Copilot Studio that summarizes news relevant to the bank's business clients. It started as a pilot, and a business team now uses it every day.
@@ -20,10 +20,7 @@ Four months (May to September 2026) in Jakarta on the bank's AI and automation t
 
 ## What I learned
 
-- **Ask early, demo often.** Requirements in a bank are almost never clear on day one. Weekly demos caught misunderstandings before they turned into rework.
-- **Hold designs loosely.** One approval doesn't mean a design is right. Having a solution architect redirect my work early taught me to welcome review instead of defending my first idea.
-- **Most LLM failures aren't model failures.** When the chatbot gave bad answers, the problem usually started in retrieval and data, not in the model.
-- **Constraints shape architecture.** Data residency rules, personal data, and on-premise systems decided what was possible long before model quality did.
-- **Small tools can have the biggest impact.** My smallest pilot, the news summarizer, is the one people use every day.
-- **Build for the next person.** Since someone else is continuing my main pilot, I learned to write code and documentation that others can pick up without me.
-- **Owning my time.** I often worked independently on several tasks at once. That taught me to prioritize, share progress without being asked, and know when to ask for help.
+- **How RAG actually works.** I learned how it goes from embeddings to a vector database, and how it retrieves information to answer a prompt.
+- **Requirements change a lot.** They changed quite often from one sprint to the next, so communicating well between teams mattered more than I expected, especially in an agile environment.
+- **Most LLM failures aren't model failures.** They are harness failures. With the chatbot, the problems were mostly in the retrieval part, not in the model. The model is just a tiny part of an AI system, and it's important to really look into everything around it.
+- **AI safety is a big deal in Indonesia.** When I interned there were restrictions on which AI models we could use, and that was a big roadblock. Compared to what I see in other parts of the world, Indonesia felt pretty heavy on AI security.
