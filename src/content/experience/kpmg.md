@@ -1,7 +1,7 @@
 ---
 role: Enterprise Solution Consultant
 place: KPMG Canada
-years: "2027"
+years: "Winter 2027"
 incoming: true
 order: 2
 ---

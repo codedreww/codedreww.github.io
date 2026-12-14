@@ -138,7 +138,7 @@ kbd {
 }
 .roles .row {
   /* The date column has a fixed width, so the columns line up from row to row. */
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 72px;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 96px;
 }
 .roles .row .y {
   text-align: right;
@@ -329,7 +329,7 @@ a.row:hover .t {
     grid-template-columns: 1fr auto;
   }
   .roles .row {
-    grid-template-columns: minmax(0, 1fr) 72px;
+    grid-template-columns: minmax(0, 1fr) 96px;
   }
   .row .b {
     grid-column: 1 / -1;
